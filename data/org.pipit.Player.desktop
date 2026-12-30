@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Pipit
+GenericName=Music Player
+Comment=Lightweight music player for YouTube
+Exec=@BIN@
+Icon=org.pipit.Player
+Categories=AudioVideo;Audio;Player;
+Keywords=music;youtube;songs;
+StartupWMClass=org.pipit.Player
