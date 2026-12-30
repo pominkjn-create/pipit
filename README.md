@@ -9,14 +9,21 @@ Uses about 30 to 45 MB of memory (PSS, which divides shared libraries between th
 ![The playlist maker](docs/maker.png)
 
 ## Install
-On Arch and derivatives:
+**Ready-built (64-bit Intel/AMD).** Download `pipit-*-linux-x86_64.tar.gz` from
+[Releases](../../releases/latest), then:
 
-    sudo pacman -S --needed base-devel gtk3 json-glib curl sdl3 opus libjpeg-turbo wayland wayland-protocols python
+    sudo pacman -S --needed gtk3 json-glib curl sdl3 opus libjpeg-turbo wayland python   # Arch and derivatives
+    tar xf pipit-*-linux-x86_64.tar.gz
+    cd pipit-*-linux-x86_64
     ./install.sh
 
-This builds Pipit and installs it into `~/.local`, no root needed. If yt-dlp is not installed, it also
-downloads the official release and checks its checksum. Other distributions need the same libraries,
-with their development packages. Remove it with `make uninstall`; your library is kept.
+It is built on an up-to-date Arch-based system, so older distributions should build from source.
+
+**From source.** Install the same libraries plus `base-devel wayland-protocols`, then run `./install.sh`
+in this folder. Other distributions also need the libraries' development packages.
+
+Either way it installs into `~/.local`, no root needed. If yt-dlp is not installed, it also downloads the
+official release and checks its checksum. `./install.sh uninstall` removes Pipit and keeps your library.
 
 Then open Pipit from the app menu, or run `pipit`, or `pipit some song` to search straight away.
 
